@@ -1,0 +1,46 @@
+{
+  "dataset": "twitter",
+  "modes": [
+    "symmetric"
+  ],
+  "etas": [
+    0.3
+  ],
+  "seeds": [
+    42
+  ],
+  "variants": [
+    "unguided_ga",
+    "guided_ambiguous",
+    "guided_amb_sparse",
+    "lp_ga_uniform",
+    "lp_ga_region",
+    "lp_only"
+  ],
+  "ga": {
+    "generations": 20,
+    "offspring": 10,
+    "survivors": 5,
+    "mutations": 40.0,
+    "revert_rate": 0.02,
+    "flip_penalty": 0.05,
+    "patience": 15,
+    "fitness": "val_f1",
+    "smart_init": true,
+    "smart_thresholds": [
+      0.2,
+      0.35
+    ]
+  },
+  "region_weights": {
+    "AMBIGUOUS": 1.0,
+    "SPARSE": 0.25,
+    "SAFE": 0.0
+  },
+  "k": 15,
+  "k_g": 15,
+  "q_rho": 0.2,
+  "tau_A": 0.5,
+  "asym_ratio": 0.5,
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Label-correction quality on Twitter (symmetric noise, mean $\pm$ std over 5 seeds): flip precision (Prec., higher is better) and false-flip rate (FFR, \% of clean labels flipped, lower is better).}
+\label{tab:recovery_twitter_symmetric}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{$\eta$=0.1} & \multicolumn{2}{c}{$\eta$=0.2} & \multicolumn{2}{c}{$\eta$=0.3} & \multicolumn{2}{c}{$\eta$=0.4} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Method & Prec. & FFR & Prec. & FFR & Prec. & FFR & Prec. & FFR \\
+\midrule
+Unguided GA & 21.71\,{\scriptsize$\pm$14.15} & 6.92\,{\scriptsize$\pm$1.70} & 36.76\,{\scriptsize$\pm$13.43} & 6.84\,{\scriptsize$\pm$1.33} & 60.99\,{\scriptsize$\pm$10.95} & 7.96\,{\scriptsize$\pm$2.25} & 65.02\,{\scriptsize$\pm$1.27} & 11.21\,{\scriptsize$\pm$0.49} \\
+Guided GA (ambiguous) & 53.34\,{\scriptsize$\pm$7.96} & 1.68\,{\scriptsize$\pm$0.43} & 68.03\,{\scriptsize$\pm$4.91} & 2.12\,{\scriptsize$\pm$0.70} & 74.85\,{\scriptsize$\pm$3.75} & 2.52\,{\scriptsize$\pm$1.10} & 69.56\,{\scriptsize$\pm$2.37} & 7.27\,{\scriptsize$\pm$1.15} \\
+LP-GA (uniform) & 58.53\,{\scriptsize$\pm$7.32} & \textbf{1.48}\,{\scriptsize$\pm$0.59} & \textbf{74.85}\,{\scriptsize$\pm$3.25} & 2.00\,{\scriptsize$\pm$0.33} & \textbf{84.46}\,{\scriptsize$\pm$1.68} & 2.69\,{\scriptsize$\pm$0.68} & 84.63\,{\scriptsize$\pm$1.73} & 4.09\,{\scriptsize$\pm$0.48} \\
+LP-GA (region) & \textbf{59.82}\,{\scriptsize$\pm$10.77} & 1.69\,{\scriptsize$\pm$0.33} & 73.74\,{\scriptsize$\pm$3.96} & \textbf{1.56}\,{\scriptsize$\pm$0.41} & 84.02\,{\scriptsize$\pm$1.03} & \textbf{2.02}\,{\scriptsize$\pm$1.07} & \textbf{85.06}\,{\scriptsize$\pm$1.44} & \textbf{3.95}\,{\scriptsize$\pm$0.40} \\
+LP only & 51.50\,{\scriptsize$\pm$1.70} & 9.27\,{\scriptsize$\pm$0.59} & 70.36\,{\scriptsize$\pm$0.54} & 9.09\,{\scriptsize$\pm$0.17} & 79.64\,{\scriptsize$\pm$0.97} & 8.99\,{\scriptsize$\pm$0.48} & 82.31\,{\scriptsize$\pm$1.82} & 9.98\,{\scriptsize$\pm$1.10} \\
+\bottomrule
+\end{tabular}
+\end{table*}

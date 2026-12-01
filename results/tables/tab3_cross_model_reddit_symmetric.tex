@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Cross-classifier generalisation on Reddit (symmetric noise): test macro-F1 (\%) of logistic regression (LR, the GA fitness model), RBF-SVM and MLP trained on the same corrected labels (mean $\pm$ std over 5 seeds). The SVM uses balanced class weights; LR and MLP do not. Bold: best non-oracle row per column.}
+\label{tab:cross_reddit_symmetric}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{$\eta$=0.3} & \multicolumn{3}{c}{$\eta$=0.4} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Method & LR & SVM & MLP & LR & SVM & MLP \\
+\midrule
+Clean oracle & 91.71\,{\scriptsize$\pm$0.00} & 93.19\,{\scriptsize$\pm$0.00} & 91.76\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} & 93.19\,{\scriptsize$\pm$0.00} & 91.76\,{\scriptsize$\pm$0.00} \\
+\midrule
+No correction & 85.91\,{\scriptsize$\pm$1.26} & 79.78\,{\scriptsize$\pm$1.98} & 88.04\,{\scriptsize$\pm$3.85} & 70.60\,{\scriptsize$\pm$3.32} & 63.84\,{\scriptsize$\pm$3.25} & 75.87\,{\scriptsize$\pm$12.96} \\
+\midrule
+Unguided GA & 86.84\,{\scriptsize$\pm$2.74} & 80.02\,{\scriptsize$\pm$5.73} & 89.15\,{\scriptsize$\pm$1.54} & 79.40\,{\scriptsize$\pm$5.67} & 70.70\,{\scriptsize$\pm$4.48} & 83.14\,{\scriptsize$\pm$5.31} \\
+Guided GA (ambiguous) & \textbf{90.13}\,{\scriptsize$\pm$1.24} & 87.91\,{\scriptsize$\pm$3.33} & \textbf{89.99}\,{\scriptsize$\pm$1.63} & 79.45\,{\scriptsize$\pm$3.75} & 73.49\,{\scriptsize$\pm$4.61} & \textbf{86.37}\,{\scriptsize$\pm$1.42} \\
+LP-GA (uniform) & 88.62\,{\scriptsize$\pm$1.35} & 87.80\,{\scriptsize$\pm$1.97} & 89.43\,{\scriptsize$\pm$1.67} & \textbf{82.89}\,{\scriptsize$\pm$3.96} & \textbf{79.66}\,{\scriptsize$\pm$2.33} & 83.96\,{\scriptsize$\pm$4.68} \\
+LP-GA (region) & 89.58\,{\scriptsize$\pm$1.41} & \textbf{88.84}\,{\scriptsize$\pm$1.84} & 87.30\,{\scriptsize$\pm$5.12} & 81.67\,{\scriptsize$\pm$5.50} & 78.46\,{\scriptsize$\pm$4.19} & 80.04\,{\scriptsize$\pm$9.49} \\
+LP only & 85.30\,{\scriptsize$\pm$2.04} & 85.92\,{\scriptsize$\pm$1.98} & 85.36\,{\scriptsize$\pm$1.89} & 75.55\,{\scriptsize$\pm$8.58} & 75.98\,{\scriptsize$\pm$4.58} & 78.20\,{\scriptsize$\pm$6.23} \\
+\bottomrule
+\end{tabular}
+\end{table*}

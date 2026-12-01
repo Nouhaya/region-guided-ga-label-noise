@@ -1,0 +1,7 @@
+mode,eta,group,n,SAFE_n,SAFE_%,AMBIGUOUS_n,AMBIGUOUS_%,SPARSE_n,SPARSE_%
+region,0.1,corrupted,582,199,34.19,233,40.03,150,25.77
+region,0.1,clean,5240,3839,73.26,386,7.37,1015,19.37
+region,0.1,all,5822,4038,69.36,619,10.63,1165,20.01
+region,0.2,corrupted,1164,332,28.52,550,47.25,282,24.23
+region,0.2,clean,4658,3465,74.39,310,6.66,883,18.96
+region,0.2,all,5822,3797,65.22,860,14.77,1165,20.01

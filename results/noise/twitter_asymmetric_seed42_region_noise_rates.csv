@@ -1,0 +1,17 @@
+mode,eta,region,n,n_corrupted,noise_rate_%,lift_vs_overall,share_of_all_corrupted_%
+asymmetric,0.1,SAFE,3922,62,1.58,0.2,13.75
+asymmetric,0.1,AMBIGUOUS,735,275,37.41,4.83,60.98
+asymmetric,0.1,SPARSE,1165,114,9.79,1.26,25.28
+asymmetric,0.1,AMBIGUOUS+SPARSE,1900,389,20.47,2.64,86.25
+asymmetric,0.2,SAFE,3652,116,3.18,0.21,12.86
+asymmetric,0.2,AMBIGUOUS,1005,552,54.93,3.55,61.2
+asymmetric,0.2,SPARSE,1165,234,20.09,1.3,25.94
+asymmetric,0.2,AMBIGUOUS+SPARSE,2170,786,36.22,2.34,87.14
+asymmetric,0.3,SAFE,3296,221,6.71,0.29,16.33
+asymmetric,0.3,AMBIGUOUS,1361,791,58.12,2.5,58.46
+asymmetric,0.3,SPARSE,1165,341,29.27,1.26,25.2
+asymmetric,0.3,AMBIGUOUS+SPARSE,2526,1132,44.81,1.93,83.67
+asymmetric,0.4,SAFE,3050,434,14.23,0.46,24.06
+asymmetric,0.4,AMBIGUOUS,1607,933,58.06,1.87,51.72
+asymmetric,0.4,SPARSE,1165,437,37.51,1.21,24.22
+asymmetric,0.4,AMBIGUOUS+SPARSE,2772,1370,49.42,1.6,75.94

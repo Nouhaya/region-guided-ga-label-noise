@@ -1,0 +1,13 @@
+mode,eta,group,n,SAFE_n,SAFE_%,AMBIGUOUS_n,AMBIGUOUS_%,SPARSE_n,SPARSE_%
+symmetric,0.1,corrupted,122,9,7.38,99,81.15,14,11.48
+symmetric,0.1,clean,1100,808,73.45,61,5.55,231,21.0
+symmetric,0.1,all,1222,817,66.86,160,13.09,245,20.05
+symmetric,0.2,corrupted,244,18,7.38,175,71.72,51,20.9
+symmetric,0.2,clean,978,719,73.52,65,6.65,194,19.84
+symmetric,0.2,all,1222,737,60.31,240,19.64,245,20.05
+symmetric,0.3,corrupted,367,36,9.81,254,69.21,77,20.98
+symmetric,0.3,clean,855,621,72.63,66,7.72,168,19.65
+symmetric,0.3,all,1222,657,53.76,320,26.19,245,20.05
+symmetric,0.4,corrupted,489,128,26.18,264,53.99,97,19.84
+symmetric,0.4,clean,733,411,56.07,174,23.74,148,20.19
+symmetric,0.4,all,1222,539,44.11,438,35.84,245,20.05

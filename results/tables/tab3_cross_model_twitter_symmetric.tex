@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Cross-classifier generalisation on Twitter (symmetric noise): test macro-F1 (\%) of logistic regression (LR, the GA fitness model), RBF-SVM and MLP trained on the same corrected labels (mean $\pm$ std over 5 seeds). The SVM uses balanced class weights; LR and MLP do not. Bold: best non-oracle row per column.}
+\label{tab:cross_twitter_symmetric}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{$\eta$=0.3} & \multicolumn{3}{c}{$\eta$=0.4} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Method & LR & SVM & MLP & LR & SVM & MLP \\
+\midrule
+Clean oracle & 92.17\,{\scriptsize$\pm$0.00} & 93.85\,{\scriptsize$\pm$0.00} & 92.11\,{\scriptsize$\pm$0.00} & 92.17\,{\scriptsize$\pm$0.00} & 93.85\,{\scriptsize$\pm$0.00} & 92.11\,{\scriptsize$\pm$0.00} \\
+\midrule
+No correction & 88.24\,{\scriptsize$\pm$0.30} & 87.00\,{\scriptsize$\pm$0.67} & 90.19\,{\scriptsize$\pm$0.29} & 79.81\,{\scriptsize$\pm$1.90} & 75.52\,{\scriptsize$\pm$1.27} & 88.15\,{\scriptsize$\pm$1.58} \\
+\midrule
+Unguided GA & 88.88\,{\scriptsize$\pm$0.95} & 88.83\,{\scriptsize$\pm$1.48} & 89.89\,{\scriptsize$\pm$0.33} & 85.66\,{\scriptsize$\pm$1.43} & 82.33\,{\scriptsize$\pm$1.10} & 88.27\,{\scriptsize$\pm$1.53} \\
+Guided GA (ambiguous) & 88.97\,{\scriptsize$\pm$0.74} & 88.69\,{\scriptsize$\pm$1.11} & \textbf{90.20}\,{\scriptsize$\pm$0.46} & 84.80\,{\scriptsize$\pm$1.01} & 81.94\,{\scriptsize$\pm$2.04} & 87.70\,{\scriptsize$\pm$1.21} \\
+LP-GA (uniform) & \textbf{89.96}\,{\scriptsize$\pm$0.45} & \textbf{89.55}\,{\scriptsize$\pm$0.63} & 89.96\,{\scriptsize$\pm$0.18} & 88.03\,{\scriptsize$\pm$0.73} & 86.91\,{\scriptsize$\pm$0.88} & \textbf{88.64}\,{\scriptsize$\pm$0.90} \\
+LP-GA (region) & 89.40\,{\scriptsize$\pm$0.70} & 89.24\,{\scriptsize$\pm$1.02} & 89.51\,{\scriptsize$\pm$0.92} & 87.55\,{\scriptsize$\pm$0.80} & 86.87\,{\scriptsize$\pm$1.22} & 88.56\,{\scriptsize$\pm$1.44} \\
+LP only & 89.26\,{\scriptsize$\pm$0.33} & 89.21\,{\scriptsize$\pm$0.44} & 89.12\,{\scriptsize$\pm$0.82} & \textbf{88.47}\,{\scriptsize$\pm$1.04} & \textbf{88.17}\,{\scriptsize$\pm$1.20} & 88.22\,{\scriptsize$\pm$1.11} \\
+\bottomrule
+\end{tabular}
+\end{table*}

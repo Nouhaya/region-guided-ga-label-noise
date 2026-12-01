@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Label-correction quality on Reddit (asymmetric noise, mean $\pm$ std over 5 seeds): flip precision (Prec., higher is better) and false-flip rate (FFR, \% of clean labels flipped, lower is better). For asymmetric noise $\eta$ is the $0\to1$ flip rate; $1\to0$ flips occur at $\eta/2$.}
+\label{tab:recovery_reddit_asymmetric}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{$\eta$=0.1} & \multicolumn{2}{c}{$\eta$=0.2} & \multicolumn{2}{c}{$\eta$=0.3} & \multicolumn{2}{c}{$\eta$=0.4} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Method & Prec. & FFR & Prec. & FFR & Prec. & FFR & Prec. & FFR \\
+\midrule
+Unguided GA & 12.46\,{\scriptsize$\pm$7.26} & 14.19\,{\scriptsize$\pm$2.00} & 23.46\,{\scriptsize$\pm$10.61} & 18.55\,{\scriptsize$\pm$2.00} & 30.29\,{\scriptsize$\pm$7.03} & 19.67\,{\scriptsize$\pm$3.98} & 29.03\,{\scriptsize$\pm$1.61} & 26.33\,{\scriptsize$\pm$4.48} \\
+Guided GA (ambiguous) & 51.95\,{\scriptsize$\pm$3.18} & 3.18\,{\scriptsize$\pm$0.42} & 68.47\,{\scriptsize$\pm$5.18} & 3.09\,{\scriptsize$\pm$1.34} & 67.97\,{\scriptsize$\pm$5.99} & 4.29\,{\scriptsize$\pm$1.44} & 72.82\,{\scriptsize$\pm$1.79} & 4.78\,{\scriptsize$\pm$1.38} \\
+LP-GA (uniform) & \textbf{67.15}\,{\scriptsize$\pm$19.08} & \textbf{1.49}\,{\scriptsize$\pm$1.45} & 65.67\,{\scriptsize$\pm$4.80} & 2.75\,{\scriptsize$\pm$1.33} & 74.46\,{\scriptsize$\pm$5.42} & \textbf{3.03}\,{\scriptsize$\pm$1.16} & \textbf{81.00}\,{\scriptsize$\pm$7.53} & \textbf{1.33}\,{\scriptsize$\pm$1.09} \\
+LP-GA (region) & 57.86\,{\scriptsize$\pm$13.37} & 2.22\,{\scriptsize$\pm$0.98} & \textbf{71.69}\,{\scriptsize$\pm$3.75} & \textbf{2.24}\,{\scriptsize$\pm$1.04} & \textbf{75.83}\,{\scriptsize$\pm$3.20} & 3.09\,{\scriptsize$\pm$0.61} & 70.99\,{\scriptsize$\pm$11.69} & 2.23\,{\scriptsize$\pm$1.45} \\
+LP only & 44.44\,{\scriptsize$\pm$0.36} & 7.42\,{\scriptsize$\pm$0.23} & 60.72\,{\scriptsize$\pm$2.94} & 8.18\,{\scriptsize$\pm$0.84} & 68.08\,{\scriptsize$\pm$0.97} & 8.76\,{\scriptsize$\pm$0.33} & 64.75\,{\scriptsize$\pm$9.00} & 12.59\,{\scriptsize$\pm$3.60} \\
+\bottomrule
+\end{tabular}
+\end{table*}

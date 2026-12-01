@@ -1,0 +1,9 @@
+mode,eta,region,n,n_corrupted,noise_rate_%,lift_vs_overall,share_of_all_corrupted_%
+region,0.1,SAFE,4038,199,4.93,0.49,34.19
+region,0.1,AMBIGUOUS,619,233,37.64,3.77,40.03
+region,0.1,SPARSE,1165,150,12.88,1.29,25.77
+region,0.1,AMBIGUOUS+SPARSE,1784,383,21.47,2.15,65.81
+region,0.2,SAFE,3797,332,8.74,0.44,28.52
+region,0.2,AMBIGUOUS,860,550,63.95,3.2,47.25
+region,0.2,SPARSE,1165,282,24.21,1.21,24.23
+region,0.2,AMBIGUOUS+SPARSE,2025,832,41.09,2.06,71.48

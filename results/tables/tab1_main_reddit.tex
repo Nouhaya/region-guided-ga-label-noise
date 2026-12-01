@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Test macro-F1 (\%) on Reddit of a logistic-regression classifier trained on the corrected labels (mean $\pm$ std over 5 noise seeds). Bold: best among the non-oracle rows. For asymmetric noise $\eta$ is the $0\to1$ flip rate; $1\to0$ flips occur at $\eta/2$.}
+\label{tab:main_reddit}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{Symmetric} & \multicolumn{4}{c}{Asymmetric} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+Method & $\eta$=0.1 & $\eta$=0.2 & $\eta$=0.3 & $\eta$=0.4 & $\eta$=0.1 & $\eta$=0.2 & $\eta$=0.3 & $\eta$=0.4 \\
+\midrule
+Clean oracle & 91.71\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} & 91.71\,{\scriptsize$\pm$0.00} \\
+\midrule
+No correction & 90.72\,{\scriptsize$\pm$1.00} & 89.91\,{\scriptsize$\pm$0.61} & 85.91\,{\scriptsize$\pm$1.26} & 70.60\,{\scriptsize$\pm$3.32} & \textbf{91.83}\,{\scriptsize$\pm$0.67} & 89.32\,{\scriptsize$\pm$1.30} & 84.20\,{\scriptsize$\pm$1.86} & 76.44\,{\scriptsize$\pm$2.61} \\
+\midrule
+Unguided GA & 89.88\,{\scriptsize$\pm$1.63} & 87.14\,{\scriptsize$\pm$1.49} & 86.84\,{\scriptsize$\pm$2.74} & 79.40\,{\scriptsize$\pm$5.67} & 90.30\,{\scriptsize$\pm$1.21} & 87.53\,{\scriptsize$\pm$1.69} & 85.13\,{\scriptsize$\pm$2.21} & \textbf{80.15}\,{\scriptsize$\pm$2.31} \\
+Guided GA (ambiguous) & \textbf{91.48}\,{\scriptsize$\pm$0.42} & \textbf{90.39}\,{\scriptsize$\pm$0.43} & \textbf{90.13}\,{\scriptsize$\pm$1.24} & 79.45\,{\scriptsize$\pm$3.75} & 90.83\,{\scriptsize$\pm$0.40} & 89.42\,{\scriptsize$\pm$0.57} & 84.09\,{\scriptsize$\pm$1.90} & 77.14\,{\scriptsize$\pm$3.57} \\
+LP-GA (uniform) & 90.42\,{\scriptsize$\pm$1.12} & 90.19\,{\scriptsize$\pm$1.53} & 88.62\,{\scriptsize$\pm$1.35} & \textbf{82.89}\,{\scriptsize$\pm$3.96} & 90.79\,{\scriptsize$\pm$0.20} & 89.80\,{\scriptsize$\pm$1.47} & 85.29\,{\scriptsize$\pm$1.44} & 75.81\,{\scriptsize$\pm$1.70} \\
+LP-GA (region) & 90.54\,{\scriptsize$\pm$0.74} & 89.56\,{\scriptsize$\pm$1.05} & 89.58\,{\scriptsize$\pm$1.41} & 81.67\,{\scriptsize$\pm$5.50} & 91.26\,{\scriptsize$\pm$0.53} & \textbf{89.99}\,{\scriptsize$\pm$0.90} & \textbf{86.24}\,{\scriptsize$\pm$0.66} & 76.57\,{\scriptsize$\pm$4.72} \\
+LP only & 88.35\,{\scriptsize$\pm$1.08} & 85.80\,{\scriptsize$\pm$1.35} & 85.30\,{\scriptsize$\pm$2.04} & 75.55\,{\scriptsize$\pm$8.58} & 87.20\,{\scriptsize$\pm$0.71} & 84.22\,{\scriptsize$\pm$1.61} & 79.45\,{\scriptsize$\pm$1.77} & 61.73\,{\scriptsize$\pm$14.29} \\
+\bottomrule
+\end{tabular}
+\end{table*}

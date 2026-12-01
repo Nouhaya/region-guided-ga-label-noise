@@ -1,0 +1,15 @@
+{
+  "dataset": "twitter",
+  "split": "train",
+  "N": 5822,
+  "d": 384,
+  "k": 15,
+  "q_rho": 0.2,
+  "tau_A": 0.5,
+  "metric": "euclidean",
+  "tau_rho": 547.8930654581396,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_length": 256,
+  "seed": 42,
+  "n_zero_radius": 0
+}
